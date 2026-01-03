@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(180deg, #ffe6f2, #fff);
+    color: #6b2c5c;
+    min-height:100vh;
+}
+.snow{
+    min-height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow:hidden;
+}
+.snow::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(white 5px, transparent 5px),
+        radial-gradient(white 5px, transparent 5px);
+    background-size: 50px 50px, 80px 80px;
+    animation: snow-fall 20s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes snow-fall{
+    from{
+        background-position: 0 0, 0 0;
+    }
+    to{
+        background-position: 0 1000px, 0 600px;
+    }
+}
+.card{
+    position: relative;
+    z-index:1;
+    background:#fff0f6;
+    width:380px;
+    padding:25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(255, 182, 193,0.4);
+    text-align: center;
+}
+h1{
+    margin-bottom:5px;
+}
+.subtitle{
+    margin-top:0;
+    font-size:0.9em;
+    color:#b24a86;
+}
+
+h2{
+    margin-top:25px;
+    font-size:1.1em;
+}
+
+input{
+    width:95%;
+    padding:8px;
+    margin:5px 0;
+    border-radius:12 px;
+    border:1px solid #f3b2cc;
+    font-family: inherit;   
+}
+
+button{
+    margin-top:8px;
+    padding: 8px 20px;
+    border-radius:15px;
+    border:none;
+    background: #f5a3c7;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition:0.2s;
+}
+button:hover{
+    background:#f08ab8;
+}
+p{
+    margin-top:6px;
+    font-size:0.95em;
+}

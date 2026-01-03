@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Flavortown Number Theory</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <div class="snow">
+            <div class="card">
+                <h1>🎀 Number Theory Calculator 🎀</h1>
+                <p class="subtitle"> Flavortown Edition ❄️</p>
+                
+                <h2>Greatest Common Divisor</h2>
+                <input type="number" id="gcd-a" placeholder="a">
+                <input type="number" id="gcd-b" placeholder="b">
+                <button onclick="gcd()"">Calculate</button>
+                <p id="gcd-result"></p>
+                
+                <h2>Least Common Multiple</h2>
+                <input type="number" id="lcm-a" placeholder="a">
+                <input type="number" id="lcm-b" placeholder="b">
+                <button onclick="lcm()">Calculate</button>
+                <p id="lcm-result"></p>
+
+                <h2>Is Prime?</h2>
+                <input type="number" id="prime-n" placeholder="n">
+                <button onclick="isPrime()"">Check</button>
+                <p id="prime-result"></p>
+
+                <h2>Prime Factorization</h2>
+                <input type="number" id="factor-n" placeholder="n">
+                <button onclick="factors()">Factorize</button>
+                <p id="factor-result"></p>
+
+                <h2>Modular Exponentiation</h2>
+                <input type="number" id="me-base" placeholder="base">
+                <input type="number" id="me-exp" placeholder="exponent">
+                <input type="number" id="me-mod" placeholder="modulus">
+                <button onclick="modExp()">Calculate</button>
+                <p id="me-result"></p>
+
+                <h2>Modular Inverse</h2>
+                <input type="number" id="mi-a" placeholder="Number (a)">
+                <input type="number" id="mi-m" placeholder="Modulus (m)">
+                <button onclick="modInv()">Calculate</button>
+                <p id="mi-result"></p>
+
+
+                <h2>Primes up to N</h2>
+                    <input type="number" id="sieve-n" placeholder="limit">
+                    <button onclick="sieve()">Generate</button>
+                    <p id="sieve-result"></p>
+            </div>
+        </div>
+        <script src="/static/script.js"></script>
+    </body>
+</html>
